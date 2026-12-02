@@ -1,0 +1,4 @@
+interface:
+  display_name: "建筑与景观空间效果图"
+  short_description: "从固定建筑与景观底图生成平面、轴测与透视的完整效果图组"
+  default_prompt: "Use $spatial-view-render to turn these architecture or landscape base views into presentation renders while preserving all locked geometry and camera framing."
